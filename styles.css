@@ -7,7 +7,7 @@
     list-style: none;
     text-decoration: none;
     font-family: 'Syne', sans-serif;
-    background:#0b2447;
+    background: #0b2447;
     color: white;   
 }
 .wrapper{
@@ -75,7 +75,7 @@
    font-weight: 700;
    padding: 1rem 2rem;
    border: none;
-   border-radius: 5px;
+   border-radius: 16px;
    transition: transform 0.3s ease-out;
 }
 
@@ -84,15 +84,16 @@
    background-color: #28a745;
 }
 
-.social-icons{
+.social-icons i{
     display: flex;
     justify-content: center;
     margin-top: 1.5rem;
     align-items: center;
 }
 
-.social-icons{
-    margin: 0 5px;
+.social-icons i {
+    margin: 1px 5px;
+    height: 4px;
 }
 
 .social-icons i{
